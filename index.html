@@ -91,7 +91,6 @@
    ];
       // {title:"تأسيس كهرباء منزل",type:"youtube",url:"https://youtu.be/VIDEO_ID"},
       // {title:"تركيب لوحة توزيع",type:"mp4",url:"my-video.mp4"}
-    ];
     document.getElementById("business-name").textContent=profile.businessName;document.getElementById("footer-name").textContent=profile.businessName;document.getElementById("owner-name").textContent=profile.ownerName;document.getElementById("summary").textContent=profile.summary;document.getElementById("about-text").textContent=profile.about;document.getElementById("city").textContent=profile.city;document.getElementById("service-area").textContent=profile.serviceArea;document.getElementById("hero-photo").src=heroImage;document.getElementById("year").textContent=new Date().getFullYear();
     document.getElementById("specialties").innerHTML=services.map((s,i)=>`<div class="specialty"><span class="specialty-icon">${s.symbol}</span><span><strong>${s.title}</strong><small>${s.note}</small></span><span class="specialty-num">0${i+1}</span></div>`).join("");
     document.getElementById("project-grid").innerHTML=projects.map((p,i)=>`<article class="card"><img src="${p.image}" alt=": ${p.title}" loading="lazy"><div class="card-copy"><div><small>${p.category}</small><h3>${p.title}</h3></div><span class="num">0${i+1}</span></div></article>`).join("");
